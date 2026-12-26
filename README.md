@@ -61,7 +61,7 @@ documents require repository access. The four systems explore:
 | **NanoExchange** · C++20 | Price-time matching, write-ahead logging and crash recovery |
 | **AgentForge** · Python | Task contracts, isolated execution and independent grading |
 
-For immediately inspectable work, use the public projects above.
+**Public review of all four systems:** [Leonardo's Lab walkthrough and case studies](https://leonardotop.github.io/lab/) · [December verification summary](https://github.com/lEoNardoToP/lEoNardoToP.github.io#readme). The recorded CPU demo and public evidence do not require access to the private implementation repository. For source inspection or a live build, contact Leonardo; the smaller repositories above are directly available.
 
 [**Deep Vault: Risk & Loot**](https://github.com/lEoNardoToP/DeepVault) is a 2D roguelite for Android and web, in development. Its public repository is currently a placeholder.
 
