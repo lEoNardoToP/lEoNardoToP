@@ -51,8 +51,7 @@ that checks the engines independently.
 
 ## Behind the lab door
 
-**Leonardo's Lab is currently private.** Its source, runnable demos and evidence
-documents require repository access. The four systems explore:
+**Leonardo's Lab — full implementation private; reviewer kit public.** The full implementation requires repository access; the public kit exposes runnable, licensed source extracts and original tests. The four systems explore:
 
 | Project | Engineering focus |
 |:--|:--|
@@ -61,7 +60,7 @@ documents require repository access. The four systems explore:
 | **NanoExchange** · C++20 | Price-time matching, write-ahead logging and crash recovery |
 | **AgentForge** · Python | Task contracts, isolated execution and independent grading |
 
-**Public review of all four systems:** [Leonardo's Lab walkthrough and case studies](https://leonardotop.github.io/lab/) · [December verification summary](https://github.com/lEoNardoToP/lEoNardoToP.github.io#readme). The recorded CPU demo and public evidence do not require access to the private implementation repository. For source inspection or a live build, contact Leonardo; the smaller repositories above are directly available.
+**Public review of all four systems:** [Leonardo's Lab walkthrough and case studies](https://leonardotop.github.io/lab/) · [Runnable code + original tests](https://github.com/lEoNardoToP/lEoNardoToP.github.io/tree/main/lab/reviewer-kit) · [December verification summary](https://github.com/lEoNardoToP/lEoNardoToP.github.io#readme). All four standalone extracts passed on 26 December 2026. No sign-in is required for public review; contact Leonardo for the full implementation or a live build.
 
 [**Deep Vault: Risk & Loot**](https://github.com/lEoNardoToP/DeepVault) is a 2D roguelite for Android and web, in development. Its public repository is currently a placeholder.
 
